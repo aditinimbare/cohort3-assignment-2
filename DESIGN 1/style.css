@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+@font-face {
+    font-family: insect;
+    src: url('insect.ttf');
+}
+@font-face {
+    font-family: classify;
+    src: url('classify.ttf');
+}
+main {
+    height: 100%;
+    width: 100%;
+    background:linear-gradient(to right, white 50%, #9d1b16 50%);
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    height: 20px;
+    width: 100%;
+}
+.links {
+    display: flex;
+    gap: 80px;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 50px;
+    font-family: sans-serif;
+}
+input[type="text"] {
+    height: 30px;
+    width: 200px;
+    border: 1px solid #a2a1a1;
+    border-radius: 50px;
+    background-color: #f0f0f0;
+    position: absolute;
+    left: 20%;
+    top: 18px;
+    padding:5px 10px; 
+    word-spacing: 10px;
+}
+h1 {
+    font-family: insect;
+    margin-left: 40px;
+}
+.content {
+    position: absolute;
+    transform: rotate(-90deg);
+    top: 45%;
+    margin-left: -50px;
+}
+h2 {
+    font-family: classify;
+    font-size: 4.5rem;
+}
+.img {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.content1 {
+    position: absolute;
+    top: 20%;
+    left: 20%;
+}
+li {
+    font-family: arial;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+ul {
+    list-style-type: disc;
+}
+li::marker {
+    color: #a30500;
+    font-size: 1rem;
+}
+.content2 {
+    position: absolute;
+    top: 20%;
+    left: 70%;
+    font-size: 2.5rem;
+    color: #ffffff;
+}
+.btn {
+    position: absolute;
+    top: 85%;
+    left: 70%;
+}
+button {
+    background-color: #dfa53c;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.price {
+    position: absolute;
+    top: 60%;
+    left: 70%;
+    font-size: 2.5rem;
+    color: #dfa53c;
+    font-family: insect;
+}
+.beetle-logo {
+    position: absolute;
+    top: 35%;
+    left: 67%;
+}
+.vertical-line {
+    height: 100px;
+    width: 1px;
+    background-color: #ffffff;
+    position: absolute;
+    top: 41%;
+    left: 76%;
+}
+h3 {
+    position: absolute;
+    top: 55%;
+    left: 70%;
+    font-size: 18px;
+    font-family: poppins;
+    font-weight: 400;
+    color: #ffffff;
+}
+.location {
+    position: absolute;
+    top: 38%;
+    left: 78%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ffffff;
+    font-family: sans-serif;
+}
+.gender {
+    position: absolute;
+    top: 45.5%;
+    left: 78%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ffffff;
+    font-family: sans-serif;
+}
+.ruler {
+    position: absolute;
+    top: 53%;
+    left: 78%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ffffff;
+    font-family: sans-serif;
+}
+.toggle1 {
+    position: absolute;
+    top: 73%;
+    left: 70%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ffffff;
+    font-family: sans-serif;
+    letter-spacing: 0.3px;
+}
+.toggle2 {
+    position: absolute;
+    top: 78%;
+    left: 70%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ffffff;
+    font-family: sans-serif;
+    letter-spacing: 0.3px;
+}
